@@ -1,0 +1,23 @@
+{
+  "provenance": "Selected entries copied from the saved outputs file; the source record ID is omitted.",
+  "predictions": {
+    "chest pain": {
+      "value": "y",
+      "evidence": [
+        "S_0"
+      ]
+    },
+    "presence of dyspnea": {
+      "value": "y",
+      "evidence": [
+        "S_1"
+      ]
+    },
+    "pneumonia": {
+      "value": "n",
+      "evidence": [
+        "S_0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "provenance": "Recomputed from cached WTTS with the project's current embedder and retrieval code; retrieval scores were not persisted in the original run output.",
+  "embedding_model": "BAAI/bge-small-en",
+  "top_k": 2,
+  "reranking": {
+    "target_time": 0.8,
+    "alpha": 0.6,
+    "beta": 0.3,
+    "gamma": 0.3
+  },
+  "questions": [
+    {
+      "crf_question": "chest pain",
+      "retrieved": [
+        {
+          "sentence_id": "S_1",
+          "text": "Pain that increases with breathing and acupressure.",
+          "similarity_score": 0.775532,
+          "reranking_score": 0.675319
+        },
+        {
+          "sentence_id": "S_2",
+          "text": "Pain described as stabbing, with no radiating sensation.",
+          "similarity_score": 0.773088,
+          "reranking_score": 0.673853
+        }
+      ]
+    },
+    {
+      "crf_question": "presence of dyspnea",
+      "retrieved": [
+        {
+          "sentence_id": "S_1",
+          "text": "Pain that increases with breathing and acupressure.",
+          "similarity_score": 0.767149,
+          "reranking_score": 0.67029
+        },
+        {
+          "sentence_id": "S_4",
+          "text": "Reports no other symptoms and disorders.",
+          "similarity_score": 0.723865,
+          "reranking_score": 0.644319
+        }
+      ]
+    },
+    {
+      "crf_question": "pneumonia",
+      "retrieved": [
+        {
+          "sentence_id": "S_0",
+          "text": "Reports well-localized pain in the left hemithorax for the past week.",
+          "similarity_score": 0.720148,
+          "reranking_score": 0.642089
+        },
+        {
+          "sentence_id": "S_1",
+          "text": "Pain that increases with breathing and acupressure.",
+          "similarity_score": 0.71785,
+          "reranking_score": 0.64071
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "provenance": "Selected entries copied from the local development annotations; the source record ID is omitted.",
+  "annotations": {
+    "chest pain": {
+      "value": "y",
+      "evidence": []
+    },
+    "presence of dyspnea": {
+      "value": "unknown",
+      "evidence": []
+    },
+    "pneumonia": {
+      "value": "unknown",
+      "evidence": []
+    }
+  }
+}
